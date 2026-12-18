@@ -1,19 +1,16 @@
-# 👑 Princess Diana – Tribute Website
+# 👑 Princess Diana — Icon Celebrity
 
-A tribute website dedicated to **Princess Diana**, celebrating her life, legacy, compassion, and humanitarian work.
+A tribute website dedicated to **Princess Diana**, created as part of the *Icon Celebrity Challenge* by [SheCodes](https://www.shecodes.io/).
 
-## 🌷 About the Project
+## 🌹 About the Project
 
-This project was developed as part of a **SheCodes competition**, where I created a website dedicated to Princess Diana, one of the most inspiring and influential figures in modern history.
+This project is a website celebrating the life, legacy, and humanitarian work of Princess Diana, one of the most beloved and influential public figures in modern history.
 
-The goal was to create a beautiful and informative experience, presenting her story, achievements, humanitarian contributions, and lasting legacy.
+The website presents information about her life, her contributions to society, her humanitarian campaigns, and her lasting impact around the world.
 
-## ✨ Features
+## 🎯 Challenge
 
-- A tribute to Princess Diana's life and legacy.
-- Biographical information and historical highlights.
-- Images and visual elements celebrating her story.
-- A design focused on elegance, readability, and user experience.
+The project was developed as part of the SheCodes Icon Celebrity Challenge, with the goal of creating a website dedicated to an iconic personality while practicing front-end development skills.
 
 ## 🛠️ Technologies Used
 
@@ -21,18 +18,28 @@ The goal was to create a beautiful and informative experience, presenting her st
 - CSS3
 - JavaScript
 
-## 🎨 Project Purpose
+## ✨ Features
 
-This project allowed me to practice front-end development, explore creative web design, and transform a historical subject into an engaging digital experience.
+- Princess Diana's biography and life story.
+- Information about her humanitarian work.
+- A tribute to her legacy and influence.
+- Visual elements dedicated to her story.
 
-It was also an opportunity to participate in a **SheCodes competition** and challenge my programming and creativity skills.
+## 💻 What I Learned
 
-## 💜 A Tribute to Her Legacy
+Through this challenge, I practiced:
 
-"Princess Diana's legacy continues to inspire kindness, compassion, and positive change around the world."
+- Building web pages with HTML.
+- Styling and organizing layouts with CSS.
+- Adding interactivity with JavaScript.
+- Developing a website based on a creative challenge.
+
+## 💗 A Tribute
+
+"Princess Diana's legacy lives on through her compassion, kindness, and dedication to helping others."
 
 ---
 
-Developed with 💜 by **Irys Rodrigues**
-
-*SheCodes Competition Project*
+**Project:** Icon Celebrity Challenge  
+**Platform:** SheCodes  
+**Developer:** Irys Rodrigues
